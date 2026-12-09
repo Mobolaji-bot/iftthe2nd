@@ -1,0 +1,20 @@
+Harborview Web & Maker Club — Starter Handout
+=============================================
+
+Welcome to the club! Here is your quick reference sheet from Chapters 1-9:
+
+1. Semantic HTML5 Structure
+   - Always start with <!DOCTYPE html> and <html lang="en">
+   - Group your page using <header>, <nav>, <main>, <section>, <aside>, and <footer>
+
+2. Essential CSS3 Rules
+   - Reset box sizing with: * { margin: 0; padding: 0; box-sizing: border-box; }
+   - Use Flexbox for rows and columns, and @media screen and (max-width: 700px) for mobile.
+
+3. Vanilla JavaScript Basics
+   - Select elements with document.querySelector(...)
+   - Respond to clicks with .addEventListener('click', ...)
+   - Toggle menus with .classList.add('nav-list-opened') and .classList.remove('nav-list-opened')
+
+Weekly Meetup: Room 204, Harborview Community Center
+Contact: hello@harborviewclub.org

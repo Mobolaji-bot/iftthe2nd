@@ -1,0 +1,6 @@
+{
+  "name": "Harborview Web & Maker Club",
+  "description": "A beginner-friendly community web design and electronics club showcase built with pure HTML5, CSS3, and Vanilla JavaScript.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

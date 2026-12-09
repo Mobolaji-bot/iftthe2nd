@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Harborview Web &amp; Maker Club</title>
+    <meta
+      name="description"
+      content="A beginner-friendly community web design and electronics club showcase built with pure HTML5, CSS3, and Vanilla JavaScript."
+    />
+    <meta property="og:title" content="Harborview Web &amp; Maker Club" />
+    <meta
+      property="og:description"
+      content="A beginner-friendly community web design and electronics club showcase built with pure HTML5, CSS3, and Vanilla JavaScript."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="main.css" />
+  </head>
+  <body id="top">
+    <!-- Top Header & Navigation Bar -->
+    <header id="main-header">
+      <div class="container header-flex">
+        <div class="brand-box">
+          <a href="#top" class="brand-title">Harborview Web &amp; Maker Club</a>
+          <span class="brand-subtitle">HTML5 &nbsp;|&nbsp; CSS3 &nbsp;|&nbsp; Vanilla JS</span>
+        </div>
+
+        <nav aria-label="Main Navigation">
+          <button
+            type="button"
+            id="menu-toggle"
+            class="menu-btn"
+            aria-label="Open Navigation Menu"
+            aria-expanded="false"
+          >
+            &#9776; Menu
+          </button>
+
+          <ul class="nav-list">
+            <li class="mobile-close-item">
+              <button
+                type="button"
+                id="menu-close"
+                class="menu-close-btn"
+                aria-label="Close Navigation Menu"
+              >
+                &times; Close
+              </button>
+            </li>
+            <li><a href="#about">About Club</a></li>
+            <li><a href="#tracks">Tracks</a></li>
+            <li><a href="#schedule">Schedule</a></li>
+            <li><a href="#media">Media</a></li>
+            <li><a href="#join-form">Join Us</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Banner Section -->
+    <section id="top-banner" class="hero-section">
+      <div class="container hero-flex">
+        <div class="hero-text">
+          <h1>Learn Web Design &amp; DIY Electronics Together</h1>
+          <p class="intro-paragraph">
+            Welcome to our neighborhood hobby club where beginners turn simple
+            code and small circuits into real weekend projects. You need
+            <u>no prior coding experience</u> to join&nbsp;&mdash; just bring a
+            curious mind and a laptop.
+          </p>
+          <p class="hero-meta">
+            Weekly Member Pass: <del>&euro;40</del>
+            <b>&euro;29 / month</b> &nbsp;&bull;&nbsp; Held every
+            1<sup>st</sup> &amp; 3<sup>rd</sup> Saturday in our
+            24&nbsp;m<sup>2</sup> studio!
+          </p>
+          <div class="hero-actions">
+            <a href="#join-form" class="btn-primary">Register for Saturday</a>
+            <a href="files/club-starter-guide.txt" download class="btn-secondary"
+              >Download Starter Guide (.txt)</a
+            >
+          </div>
+        </div>
+
+        <div class="hero-image-box">
+          <img
+            src="/src/assets/images/club_workshop_hero_1796816996879.jpg"
+            alt="Members working together on laptops and electronics kits at Harborview Web and Maker Club"
+          />
+          <p class="image-caption">
+            <i>Saturday afternoon build session in Room 204</i>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Two-Column Content Area: <main> + <aside> -->
+    <div class="container layout-flex">
+      <main id="main-content">
+        <!-- Section 1: About & Lists -->
+        <section id="about" class="card">
+          <h2>About Our Club</h2>
+          <p class="story-paragraph">
+            Founded by local students and weekend tinkerers, Harborview Web
+            &amp; Maker Club focuses on <i>learn by building</i>. Instead of
+            jumping straight into heavy frameworks, we practice clean semantic
+            tags like <code>&lt;header&gt;</code>, <code>&lt;section&gt;</code>,
+            and <code>&lt;footer&gt;</code> alongside hands-on soldering and
+            breadboard basics.
+          </p>
+
+          <div class="lists-flex">
+            <div class="list-box">
+              <h3>3 Steps to Your First Webpage</h3>
+              <ol class="styled-ol">
+                <li>Sketch your layout on grid paper first.</li>
+                <li>Write valid HTML5 elements and check entities.</li>
+                <li>Style with external CSS3 and test on mobile.</li>
+              </ol>
+            </div>
+
+            <div class="list-box">
+              <h3>What to Bring to Club Night</h3>
+              <ul class="styled-ul">
+                <li>A charged laptop &amp; text editor</li>
+                <li>Reusable bottle of H<sub>2</sub>O</li>
+                <li>Notebook for wireframes &amp; resistor notes</li>
+                <li>Optional project sketch or breadboard kit</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 2: Core Tracks with Positioned Badge -->
+        <section id="tracks" class="card">
+          <h2>Our Core Workshop Tracks</h2>
+          <p class="section-lead">
+            Pick a beginner track below. Each track runs for four relaxed
+            weekend sessions.
+          </p>
+
+          <div class="tracks-flex">
+            <article class="track-card track-card-featured">
+              <span class="badge-new">Popular!</span>
+              <h4>HTML5 &amp; CSS3 Basics</h4>
+              <p>
+                Build multi-section semantic pages using Flexbox, positioning,
+                and clean typography.
+              </p>
+              <p class="price-line">
+                Fee: <span class="highlight-tag">&euro;29</span>
+              </p>
+            </article>
+
+            <article class="track-card">
+              <h4>Vanilla JS Interactions</h4>
+              <p>
+                Master DOM selection, click listeners, form feedback, and mobile
+                navigation drawers.
+              </p>
+              <p class="price-line">
+                Fee: <span class="highlight-tag">&euro;32</span>
+              </p>
+            </article>
+
+            <article class="track-card">
+              <h4>Breadboard Electronics</h4>
+              <p>
+                Wire LEDs, switches, and sensors safely while learning resistor
+                math and clean wiring.
+              </p>
+              <p class="price-line">
+                Fee: <span class="highlight-tag">&euro;35</span>
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Section 3: Schedule Table with border="1", caption, colspan, rowspan -->
+        <section id="schedule" class="card">
+          <h2>Weekly Workshop Schedule</h2>
+          <p class="section-lead">
+            Check session times, rooms, and drop-in fees before booking your
+            seat.
+          </p>
+
+          <div class="table-wrapper">
+            <table border="1" class="schedule-table">
+              <caption>
+                Harborview Club Timetable &amp; Drop-In Fees (Autumn Term)
+              </caption>
+              <thead>
+                <tr>
+                  <th>Day &amp; Shift</th>
+                  <th>Session Topic</th>
+                  <th>Room</th>
+                  <th>Fee (&euro;)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td rowspan="2"><b>Tuesday</b><br />Evening</td>
+                  <td>HTML5 Semantic Tags &amp; Lists</td>
+                  <td>Room 204</td>
+                  <td>&euro;15</td>
+                </tr>
+                <tr>
+                  <td>CSS3 Flexbox &amp; Box Model Clinic</td>
+                  <td>Room 204</td>
+                  <td>&euro;15</td>
+                </tr>
+                <tr>
+                  <td><b>Thursday</b><br />Evening</td>
+                  <td>Vanilla JS Events &amp; Mobile Drawers</td>
+                  <td>Lab B</td>
+                  <td>&euro;18</td>
+                </tr>
+                <tr>
+                  <td><b>Saturday</b><br />Morning</td>
+                  <td>Breadboard &amp; LED Circuit Build</td>
+                  <td>Maker Desk</td>
+                  <td>&euro;25</td>
+                </tr>
+                <tr>
+                  <td colspan="3">
+                    <b>All-Access Monthly Member Pass</b> (Includes Starter
+                    Guide &amp; Coffee)
+                  </td>
+                  <td><b>&euro;29</b></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Section 4: Media & Photo Gallery (<audio>, <video>, <img>) -->
+        <section id="media" class="card">
+          <h2>Media &amp; Project Gallery</h2>
+
+          <div class="gallery-flex">
+            <figure class="gallery-item">
+              <img
+                src="/src/assets/images/web_sketch_notebook_1796816997812.jpg"
+                alt="Grid notebook showing hand-drawn website wireframe sketches beside a pencil and brass ruler"
+              />
+              <figcaption>Wireframing our homepage on grid paper</figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+              <img
+                src="/src/assets/images/soldering_workbench_1796816996979.jpg"
+                alt="Beginner electronics workbench with breadboard, jumper wires, LEDs, and notebook"
+              />
+              <figcaption>Saturday LED breadboard starter bench</figcaption>
+            </figure>
+          </div>
+
+          <div class="av-flex">
+            <div class="av-box">
+              <h3>Audio &amp; Welcome Chime</h3>
+              <p>Listen to our club intro chime recorded at the studio:</p>
+              <audio controls>
+                <source src="media/club-welcome.wav" type="audio/wav" />
+                Your browser does not support the audio element.
+              </audio>
+            </div>
+
+            <div class="av-box">
+              <h3>Video Workshop Preview</h3>
+              <p>Quick 6-second tour of our Harborview build room:</p>
+              <video
+                controls
+                poster="/src/assets/images/club_workshop_hero_1796816996879.jpg"
+              >
+                <source src="media/workshop-demo.mp4" type="video/mp4" />
+                Your browser does not support the video element.
+              </video>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 5: Full Validated Registration Form -->
+        <section id="join-form" class="card">
+          <h2>Membership Registration Form</h2>
+          <p class="section-lead">
+            Complete the form below to reserve a workshop bench. Fields marked
+            with <span class="required-star">*</span> are required.
+          </p>
+
+          <div class="progress-wrapper">
+            <label for="form-progress">
+              Form Completion Progress:
+              <span id="progress-text">0%</span>
+            </label>
+            <progress id="form-progress" value="0" max="100">0%</progress>
+          </div>
+
+          <form id="club-registration-form" method="post" action="#join-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="full-name"
+                  >Full Name <span class="required-star">*</span></label
+                >
+                <input
+                  type="text"
+                  id="full-name"
+                  name="full_name"
+                  required
+                  minlength="2"
+                  placeholder="e.g. Alex Carter"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="member-email"
+                  >Email Address <span class="required-star">*</span></label
+                >
+                <input
+                  type="email"
+                  id="member-email"
+                  name="member_email"
+                  required
+                  placeholder="alex@example.com"
+                />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="member-password"
+                  >Member Portal Passcode
+                  <span class="required-star">*</span></label
+                >
+                <input
+                  type="password"
+                  id="member-password"
+                  name="member_password"
+                  required
+                  minlength="6"
+                  placeholder="Minimum 6 characters"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="member-age"
+                  >Age (18+ Required)
+                  <span class="required-star">*</span></label
+                >
+                <input
+                  type="number"
+                  id="member-age"
+                  name="member_age"
+                  min="18"
+                  max="110"
+                  required
+                  placeholder="18"
+                />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="start-date"
+                  >Preferred Start Date
+                  <span class="required-star">*</span></label
+                >
+                <input
+                  type="date"
+                  id="start-date"
+                  name="start_date"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="workshop-track"
+                  >Choose Workshop Track
+                  <span class="required-star">*</span></label
+                >
+                <select id="workshop-track" name="workshop_track" required>
+                  <option value="">-- Select a Track --</option>
+                  <option value="html-css">
+                    HTML5 &amp; CSS3 Foundations (&euro;29)
+                  </option>
+                  <option value="vanilla-js">
+                    Vanilla JavaScript Interactions (&euro;32)
+                  </option>
+                  <option value="electronics">
+                    Breadboard &amp; LED Electronics (&euro;35)
+                  </option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Grouped Radio Buttons using shared name="membership_tier" -->
+            <fieldset class="radio-fieldset">
+              <legend>
+                Membership Pass Option <span class="required-star">*</span>
+              </legend>
+              <div class="radio-group">
+                <label class="inline-choice">
+                  <input
+                    type="radio"
+                    name="membership_tier"
+                    value="drop-in"
+                    required
+                  />
+                  Single Drop-In (&euro;15)
+                </label>
+                <label class="inline-choice">
+                  <input
+                    type="radio"
+                    name="membership_tier"
+                    value="monthly"
+                    checked
+                  />
+                  Monthly Club Pass (&euro;29)
+                </label>
+                <label class="inline-choice">
+                  <input
+                    type="radio"
+                    name="membership_tier"
+                    value="supporter"
+                  />
+                  Supporter &amp; Kit Bundle (&euro;45)
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="experience-range">
+                  HTML/CSS Comfort Level (1 to 10):
+                  <b id="range-value">5</b>
+                </label>
+                <input
+                  type="range"
+                  id="experience-range"
+                  name="experience_range"
+                  min="1"
+                  max="10"
+                  value="5"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="sketch-file"
+                  >Upload Wireframe or Photo (Optional)</label
+                >
+                <input
+                  type="file"
+                  id="sketch-file"
+                  name="sketch_file"
+                  accept="image/*,.pdf,.txt"
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="project-notes">What would you like to build?</label>
+              <textarea
+                id="project-notes"
+                name="project_notes"
+                rows="4"
+                placeholder="Tell us about a personal webpage, hobby site, or LED gadget you want to create..."
+              ></textarea>
+            </div>
+
+            <div class="checkbox-group">
+              <label class="inline-choice">
+                <input
+                  type="checkbox"
+                  id="agree-rules"
+                  name="agree_rules"
+                  required
+                />
+                I agree to follow the workshop safety &amp; shared tool rules
+                <span class="required-star">*</span>
+              </label>
+
+              <label class="inline-choice">
+                <input
+                  type="checkbox"
+                  id="newsletter-opt"
+                  name="newsletter_opt"
+                />
+                Send me monthly club notes and free HTML practice prompts
+              </label>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-primary">
+                Submit Registration
+              </button>
+              <button type="reset" class="btn-reset">Clear Form</button>
+            </div>
+
+            <div id="form-status" class="form-status" aria-live="polite"></div>
+          </form>
+        </section>
+      </main>
+
+      <!-- Sidebar <aside> -->
+      <aside id="sidebar">
+        <div class="aside-card">
+          <h3>Quick Links &amp; Notes</h3>
+          <p class="aside-lead">
+            Every great website starts with plain HTML structure before adding
+            fancy colors or layout rules.
+          </p>
+
+          <h5>Safety &amp; Equipment Note</h5>
+          <p class="aside-text">
+            Our soldering station includes a quiet CO<sub>2</sub> &amp; fume
+            filter fan. Safety glasses are available at Desk 1.
+          </p>
+
+          <h5>Instructor Office Hours</h5>
+          <p class="aside-text">
+            Drop by 30 minutes before any session for help debugging broken
+            links or CSS margins.
+          </p>
+
+          <div class="aside-links-box">
+            <h6>Document Checklist &amp; Resources</h6>
+            <ul class="aside-links">
+              <li>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >MDN HTML5 Reference &#8599;</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/CSS"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >MDN CSS3 Reference &#8599;</a
+                >
+              </li>
+              <li>
+                <a href="files/club-starter-guide.txt" download
+                  >Club Starter Guide (.txt)</a
+                >
+              </li>
+              <li>
+                <a href="mailto:hello@harborviewclub.org"
+                  >Email: hello@harborviewclub.org</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Fixed Back-to-Top Button -->
+    <button
+      type="button"
+      id="back-to-top"
+      class="back-to-top-btn"
+      title="Back to top"
+    >
+      &uarr; Top
+    </button>
+
+    <!-- Semantic Footer -->
+    <footer id="main-footer">
+      <div class="container footer-flex">
+        <p>
+          &copy; 2026 Harborview Web &amp; Maker Club &nbsp;|&nbsp; Built with
+          HTML5, CSS3 &amp; Vanilla JS
+        </p>
+        <p>
+          Questions?
+          <a href="mailto:hello@harborviewclub.org"
+            >hello@harborviewclub.org</a
+          >
+        </p>
+      </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
